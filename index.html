@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio Games</title>
+    <link rel="icon" type="image/x-icon" href="./icons8-git-16.png"/>
+</head>
+<body>
+    <div id="header">
+        <h2 style="margin: 0px;">Portfolio: Games</h2>
+    </div>
+    <div id="top-div">
+        <div style="float: left; margin-right:30px; margin-bottom: 0px;">
+            <img src="overlay.gif" id="overlay">
+            <canvas id="channel" width="400px" height="400px"></canvas>
+        </div>
+        <div id="blurb-box" w3-include-html="">
+            <h1>Game Select</h1>
+            <h3>Pick a game from the bottom</h3>
+            <p>Games: <ul>
+                <li>Copter</li>
+                <li>Rift</li>
+            </ul></p>
+        </div>
+    </div>
+
+    
+    <div id="bottom-view">
+        <div style="background: linear-gradient(180deg, rgb(0,0,0), rgba(0,0,100,0.2) 65%, rgba(39, 40, 34, 1) 95%); height: 100%;">
+            <div style="background-color: rgba(0, 0, 0, 0.0); backdrop-filter: blur(8px); padding-top: 5px; height: 100%;">
+                <button class="style-1" onclick="window.location.href='index.html?game=copter'">
+                    Copter
+                    <img src="copter/img/copter.png" width="180" height="130" style="transform: scale(0.6); top:25px; right: 6px;">
+                </button>
+                <button class="style-1" onclick="window.location.href='index.html?game=rift'">
+                    Rift
+                    <img src="rift/img/bell.png" width="112" height="192" style="transform: scale(-0.6, 0.6); right: 30px; top: 8;">
+                </button>
+                <button class="style-1">Mt.Where</button>
+            </div>
+        </div>
+    </div>
+    <div id="scripts">
+        <script src="spriteLogic.js"></script>
+        <script src="keyLogic.js"></script>
+        <script src="pageMan.js"></script>
+    </div>
+</body>
